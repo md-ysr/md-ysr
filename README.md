@@ -1,16 +1,21 @@
-## Hi there 👋
+### `$ whoami`
 
-<!--
-**md-ysr/md-ysr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```python
+class MohammedYasir:
+    age        = 20
+    company    = "Arup"
+    role       = "Data Scientist"
+    university = "Northeastern University"
+    programme  = "Degree Apprenticeship"
+    background = [ "Software Development", "Web Development", "UI Design" ]
+```
 
-Here are some ideas to get you started:
+### `$ contact`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```python
+contact = {
+    "github":   "github.com/md-ysr",
+    "linkedin": "linkedin.com/in/mdysr",
+    "email":    "info@mohammedyasir.co.uk",
+}
+```
